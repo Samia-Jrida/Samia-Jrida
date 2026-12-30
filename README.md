@@ -83,3 +83,43 @@
 - Docker Compose, Minikube
 - Jupyter Notebook, Google Colab
 - IntelliJ IDEA
+
+
+---
+
+## 🚀 Featured Projects
+
+### 🧠 Intelligent RAG System with Knowledge Graph
+
+An intelligent Retrieval-Augmented Generation system
+integrating semantic search and knowledge graph capabilities.
+
+**Key Features:**
+- Document ingestion, chunking and semantic embeddings.
+- RAG pipeline for augmented generation.
+- Knowledge graph modeling with Neo4j.
+- Community detection using the Louvain algorithm.
+- REST API and interactive graph visualization.
+- Containerization with Docker and Kubernetes.
+
+**Technologies:** Python, FastAPI, Neo4j, FAISS,
+Hugging Face, Sentence-Transformers, Docker, Kubernetes.
+
+---
+
+### 🤖 Agentic AI – Intelligent Collection Analytics
+
+An intelligent solution developed during my internship
+at CIMR to automate collection data processing and analysis.
+
+**Key Features:**
+- Automated processing of monthly collection movements.
+- Data pipelines and historical data management.
+- Dynamic dashboards and business KPIs.
+- LLM integration through MCP for natural language
+  interaction with business data.
+
+**Technologies:** Python, LangGraph, MCP, LLM,
+PostgreSQL, FastAPI, React, Next.js.
+
+---
