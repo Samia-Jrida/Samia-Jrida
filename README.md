@@ -123,3 +123,25 @@ at CIMR to automate collection data processing and analysis.
 PostgreSQL, FastAPI, React, Next.js.
 
 ---
+
+
+---
+
+## 📈 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Samia-Jrida&show_icons=true&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samia-Jrida&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Samia-Jrida&theme=tokyonight&hide_border=true"
+  />
+</p>
