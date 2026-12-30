@@ -145,3 +145,21 @@ PostgreSQL, FastAPI, React, Next.js.
     src="https://github-readme-streak-stats.herokuapp.com/?user=Samia-Jrida&theme=tokyonight&hide_border=true"
   />
 </p>
+
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/samia-jrida">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:samiajrida08@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
+
+<p align="center">
+  📍 Casablanca, Morocco
+</p>
