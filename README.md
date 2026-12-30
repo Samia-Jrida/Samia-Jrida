@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**Samia-Jrida/Samia-Jrida** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Samia Jrida</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  AI & Data Science Engineering Student
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  5th-year Engineering Student at EMSI Casablanca, Morocco
+</p>
+
+<p align="center">
+  Interested in Artificial Intelligence, Data Science,
+  Machine Learning and Data Engineering.
+</p>
+
+---
+
+### 👩‍💻 About Me
+
+- 🎓 5th-year Computer Engineering student at EMSI Casablanca.
+- 🤖 Specialized in Artificial Intelligence & Data Science.
+- 🧠 Interested in Machine Learning, Deep Learning and Generative AI.
+- 🔍 Exploring LLMs, RAG and Agentic AI systems.
+- 📊 Interested in Data Engineering and intelligent data solutions.
+- 🎯 Looking for a Final Year Internship (PFE) starting February 2027.
+
