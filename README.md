@@ -90,6 +90,14 @@ Built a ticket management platform with React, Node.js, Express and MongoDB. *Pr
 | **Databases** | PostgreSQL, Neo4j, MongoDB, SQL Server |
 | **Backend & DevOps** | Python, SQL, FastAPI, Docker, Kubernetes, GitHub Actions |
 
-## 📜 Certification
+## 📜 Certifications & Courses
 
-Oracle Cloud Infrastructure Certified AI Foundations Associate (August 2026)
+**Oracle certifications**
+- [Oracle Fusion AI Agent Studio Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=401454cae50b10e178fed6ae24dbe88a01993519ae7ad2e4ed28644aa00099fa) · October 2026
+- [Oracle AI Database Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=acba16e33c66753b84e62c7438bf92102fac2c3f1c05febeeb92f2ba0259d254) · October 2026
+- Oracle Cloud Infrastructure Certified AI Foundations Associate · August 2026
+
+**Selected courses**
+- [Building Generative AI-Powered Applications with Python](https://coursera.org/verify/KJGQBTWPXZ23) · IBM, November 2026
+- [Introduction to Big Data with Spark and Hadoop](https://coursera.org/verify/X6OT4SD05GBQ) · IBM, November 2026
+- [Neural Networks and Deep Learning](https://coursera.org/verify/6RQ3ZVAX3U86) · DeepLearning.AI, July 2025
