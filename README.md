@@ -1,165 +1,95 @@
-
 <h1 align="center">Hi 👋, I'm Samia Jrida</h1>
 
-<h3 align="center">
-  AI & Data Science Engineering Student
-</h3>
+<h3 align="center">AI & Data Science Engineering Student · LLM, RAG & Data Engineering</h3>
 
 <p align="center">
-  5th-year Engineering Student at EMSI Casablanca, Morocco
+  I build AI assistants that cite their sources, and the data pipelines behind them.
 </p>
 
 <p align="center">
-  Interested in Artificial Intelligence, Data Science,
-  Machine Learning and Data Engineering.
+  🎯 <b>Looking for a final-year internship (PFE) in AI / Data, starting February 2027</b><br/>
+  📍 Casablanca, Morocco · 🗣️ Arabic, French, English
 </p>
 
----
-
-### 👩‍💻 About Me
-
-- 🎓 5th-year Computer Engineering student at EMSI Casablanca.
-- 🤖 Specialized in Artificial Intelligence & Data Science.
-- 🧠 Interested in Machine Learning, Deep Learning and Generative AI.
-- 🔍 Exploring LLMs, RAG and Agentic AI systems.
-- 📊 Interested in Data Engineering and intelligent data solutions.
-- 🎯 Looking for a Final Year Internship (PFE) starting February 2027.
-
-
-
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/samia-jrida"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
+  <a href="mailto:samiajrida08@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
 </p>
-
-### 🤖 AI & Machine Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-</p>
-
-- Machine Learning: Regression, Classification, Clustering
-- Deep Learning: MLP, CNN, RNN
-- Natural Language Processing (NLP)
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- LangChain & LangGraph
-- Hugging Face Transformers
-- Sentence-Transformers
-- MCP, FAISS & MLflow
-
-### 📊 Data Engineering & Big Data
-- ETL / ELT Pipelines
-- Apache Spark & Apache Kafka
-- Apache Airflow & Hadoop
-- HDFS & Cloudera
-- Medallion Architecture (Bronze / Silver / Gold)
-- Lambda & Kappa Architectures
-
-### 🌐 Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,express,react,nextjs" />
-</p>
-
-- Pydantic, Streamlit, REST APIs
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
-</p>
-
-- Microsoft SQL Server
-- Neo4j
-- Qdrant
-
-### ⚙️ DevOps & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,linux,vscode" />
-</p>
-
-- Docker Compose, Minikube
-- Jupyter Notebook, Google Colab
-- IntelliJ IDEA
-
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🧠 Intelligent RAG System with Knowledge Graph
+### 🔭 [AstroCrew](https://github.com/Samia-Jrida/AstroCrew_RAG) · Multimodal agentic RAG assistant
+*Individual project*
 
-An intelligent Retrieval-Augmented Generation system
-integrating semantic search and knowledge graph capabilities.
+Answers astronomy questions in French and English from 25 documents, cites its sources, and says "I don't know" when the answer is not in the corpus.
 
-**Key Features:**
-- Document ingestion, chunking and semantic embeddings.
-- RAG pipeline for augmented generation.
-- Knowledge graph modeling with Neo4j.
-- Community detection using the Louvain algorithm.
-- REST API and interactive graph visualization.
-- Containerization with Docker and Kubernetes.
+- Multi-agent orchestration with LangGraph, a custom MCP server, and human approval before any action
+- Hybrid search (BGE-M3 + BM25) with a fine-tuned reranker: **MRR from 0.916 to 0.965**
+- Role-based access control and prompt-injection protection
 
-**Technologies:** Python, FastAPI, Neo4j, FAISS,
-Hugging Face, Sentence-Transformers, Docker, Kubernetes.
+`LangGraph` `MCP` `Qdrant` `Ollama` `CLIP` `LangSmith` `Gradio` `Docker`
 
----
+### ✈️ [FlightDelay Analytics](https://github.com/Samia-Jrida/FlightDelay_Analytics) · Big Data platform
+*Team of 3 · My role: data engineering and batch processing*
 
-### 🤖 Agentic AI – Intelligent Collection Analytics
+Analyses **38.3 million US flights** (2020–2025) and predicts the risk of arrival delay.
 
-An intelligent solution developed during my internship
-at CIMR to automate collection data processing and analysis.
+- Lambda architecture with a Medallion lakehouse (Bronze / Silver / Gold) on Delta Lake
+- Batch pipeline from raw files to PostgreSQL, with automated data quality checks
 
-**Key Features:**
-- Automated processing of monthly collection movements.
-- Data pipelines and historical data management.
-- Dynamic dashboards and business KPIs.
-- LLM integration through MCP for natural language
-  interaction with business data.
+`Spark` `Delta Lake` `Kafka` `Airflow` `Great Expectations` `MLflow` `Superset` `Docker`
 
-**Technologies:** Python, LangGraph, MCP, LLM,
-PostgreSQL, FastAPI, React, Next.js.
+📊 [See the dashboard](https://github.com/Samia-Jrida/FlightDelay_Analytics/blob/HEAD/docs/dashboard/performance_des_vols.jpg)
 
----
+### 🧬 [ThesisGraph-RAG](https://github.com/Samia-Jrida/ThesisGraph-RAG) · RAG with a knowledge graph
+*4th-year project (PFA)*
 
+Ask a question about a thesis and get an answer with its source passage.
 
----
+- Hybrid search (FAISS + BM25) combined with a Neo4j knowledge graph and Louvain communities
+- Q-learning agent that chooses between vector and graph retrieval
+- Built-in comparison of seven retrieval methods
 
-## 📈 GitHub Statistics
+`FastAPI` `Neo4j` `FAISS` `Sentence-Transformers` `Docker` `Kubernetes`
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Samia-Jrida&show_icons=true&theme=tokyonight&hide_border=true"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samia-Jrida&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-  />
-</p>
+<img alt="Knowledge graph extracted from the thesis" src="https://raw.githubusercontent.com/Samia-Jrida/ThesisGraph-RAG/HEAD/docs/graphe.png" width="700" />
 
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Samia-Jrida&theme=tokyonight&hide_border=true"
-  />
-</p>
+### 🧠 [ArchMind AI](https://github.com/Samia-Jrida/ArchMind_AI) · Software architecture assistant
+*Team of 3 · My role: data contract, architecture engine and MLOps*
 
+Turns a project description into a justified software architecture, with diagrams and a report.
+
+- Rule-based architecture engine with a controlled technology catalogue
+- Automated tests, MLflow tracking, Docker image and CI with GitHub Actions
+
+`Python` `Pydantic` `Ollama` `scikit-learn` `MLflow` `GitHub Actions` `Streamlit`
+
+**Also:** [cell nuclei detection](https://github.com/wissalhlm/Vision_Artificielle_Project) (team of 3; I built detection, counting and evaluation) · [deep learning in PyTorch](https://github.com/Samia-Jrida/Deeplearning_project) (MLP, CNN, RNN)
 
 ---
 
-## 🌐 Connect With Me
+## 💼 Experience
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/samia-jrida">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:samiajrida08@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+**Data Analyst & AI Developer Intern · CIMR** (July – August 2026)
+Automated the processing of collection data, built KPI dashboards, and connected an LLM through MCP to query the data in natural language. *Private company code.*
 
-<p align="center">
-  📍 Casablanca, Morocco
-</p>
+**Full-Stack Developer Intern · Maroc Météo** (July 2025)
+Built a ticket management platform with React, Node.js, Express and MongoDB. *Private company code.*
+
+---
+
+## 🛠️ Main Skills
+
+| Area | Tools |
+|---|---|
+| **GenAI / NLP** | LangGraph, LangChain, MCP, Hugging Face, FAISS, Qdrant, Ollama |
+| **Machine Learning** | PyTorch, TensorFlow, scikit-learn, MLflow |
+| **Data Engineering** | Spark, Delta Lake, Kafka, Airflow, Great Expectations |
+| **Databases** | PostgreSQL, Neo4j, MongoDB, SQL Server |
+| **Backend & DevOps** | Python, SQL, FastAPI, Docker, Kubernetes, GitHub Actions |
+
+## 📜 Certification
+
+Oracle Cloud Infrastructure Certified AI Foundations Associate (August 2026)
