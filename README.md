@@ -72,11 +72,31 @@ Turns a project description into a justified software architecture, with diagram
 
 ## 💼 Experience
 
-**Data Analyst & AI Developer Intern · CIMR** (July – August 2026)
-Automated the processing of collection data, built KPI dashboards, and connected an LLM through MCP to query the data in natural language. *Private company code.*
+### Data Analyst & AI Developer Intern · CIMR
+*July – August 2026 · Casablanca · Company data is confidential*
 
-**Full-Stack Developer Intern · Maroc Météo** (July 2025)
-Built a ticket management platform with React, Node.js, Express and MongoDB. *Private company code.*
+**📊 Recouvrement IA** · Collection tracking platform
+
+- Automated the import and validation of monthly Excel files, with a full history of each case
+- Built a dashboard with KPIs, month-to-month comparison and anomaly alerts
+- Added automatic PowerPoint reports and an assistant that answers questions in French from SQL queries
+
+`Python` `FastAPI` `PostgreSQL` `React` `pandas` `Docker`
+
+**📰 BO Analyzer** · Legal notice analysis with an AI agent
+
+- Extracted legal notices from long Arabic PDF bulletins with a four-column, right-to-left layout
+- Matched companies against a watchlist by registration number and name similarity
+- Developed an LLM agent that queries the results through a dedicated MCP server with 10 tools
+
+`Python` `Flask` `MCP` `LLM` `pdfplumber` `RapidFuzz` `Docker`
+
+### Full-Stack Developer Intern · Maroc Météo
+*July 2025 · Casablanca · Private company code*
+
+Built a ticket management platform end to end, from requirements to testing.
+
+`React` `Node.js` `Express.js` `MongoDB`
 
 ---
 
