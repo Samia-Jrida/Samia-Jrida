@@ -103,8 +103,6 @@ Turns a project description into a justified software architecture, with diagram
 **Internship version:** `React` `Node.js` `Express.js` `MongoDB`<br/>
 **Public front-end demo:** `Next.js` `React` `TypeScript` `Tailwind CSS`
 
-<img alt="TicketFlow admin view with demo data" src="https://raw.githubusercontent.com/Samia-Jrida/TicketFlow/HEAD/docs/screenshots/admin.png" width="700" />
-
 ---
 
 ## 🛠️ Main Skills
