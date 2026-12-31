@@ -91,6 +91,14 @@ Turns a project description into a justified software architecture, with diagram
 
 `Python` `Flask` `MCP` `LLM` `pdfplumber` `RapidFuzz` `Docker`
 
+**🔎 RC-ICE Scraper** · Company identifier search and matching
+
+- Finds the trade register (RC) and common company identifier (ICE) numbers of Moroccan companies from an Excel or CSV list of names
+- Searches several configurable websites, with rate limiting and `robots.txt` compliance
+- Merges the results, gives each match a confidence score, and leaves only doubtful cases for manual review
+
+`TypeScript` `Node.js` `Express` `React` `Web scraping` `GitHub Actions`
+
 ### Full-Stack Developer Intern · Maroc Météo
 *July 2025 · Casablanca · Company code and data are private*
 
