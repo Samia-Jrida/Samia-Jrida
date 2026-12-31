@@ -92,11 +92,18 @@ Turns a project description into a justified software architecture, with diagram
 `Python` `Flask` `MCP` `LLM` `pdfplumber` `RapidFuzz` `Docker`
 
 ### Full-Stack Developer Intern · Maroc Météo
-*July 2025 · Casablanca · Private company code*
+*July 2025 · Casablanca · Company code and data are private*
 
-Built a ticket management platform end to end, from requirements to testing.
+**🎫 [TicketFlow](https://github.com/Samia-Jrida/TicketFlow)** · IT support ticket management
 
-`React` `Node.js` `Express.js` `MongoDB`
+- Gathered requirements, wrote the specifications, and built the platform end to end with test scenarios
+- Designed three role-based workspaces: employees report issues, technicians handle them, admins assign and monitor
+- Added ticket history, search and filters, statistics, and CSV reports
+
+**Internship version:** `React` `Node.js` `Express.js` `MongoDB`<br/>
+**Public front-end demo:** `Next.js` `React` `TypeScript` `Tailwind CSS`
+
+<img alt="TicketFlow admin view with demo data" src="https://raw.githubusercontent.com/Samia-Jrida/TicketFlow/HEAD/docs/screenshots/admin.png" width="700" />
 
 ---
 
